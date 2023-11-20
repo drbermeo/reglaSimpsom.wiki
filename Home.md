@@ -1,3 +1,35 @@
+# Programación Funcional y Reactiva
+## Higher Order Funtions
+
+**Trabajo de Consulta**
+
+**Objetivos**:
+
+- Aplicar los conocimientos sobre funciones de orden superior.
+- Enviar una función como parámetro.
+### Descripción:
+**Uno de los métodos de integración numérica se denomina como Simpson 1/3. Ese
+método estable lo siguiente:**
+
+![](https://latex.codecogs.com/gif.latex?%5C%5B%20%5Cint_%7Ba%7D%5E%7Bb%7D%20f%28x%29%20%5C%2C%20dx%20%5Capprox%20%5C%28b-a%29%5Cleft%5B%5Cleft%28%5Cfrac%7Bf%28a%29&plus;4f%28s%29&plus;f%28b%29%7D%7B6%7D%5Cright%29%20%5Cright%5D)
+
+En donde:
+
+s corresponde a: ![](https://latex.codecogs.com/gif.latex?s%3D%20%5Cfrac%7Ba+b%7D%7B2%7D)
+
+Un ejemplo de aproximación es el siguiente:
+ 
+![](https://latex.codecogs.com/svg.image?I%20=%20\int_{3}^{5}%20(-x^{2}+8x-12)%20dx)  ≅ 7.33
+ 
+Utilizando los conceptos expuestos anteriormente debe:
+1. Crear una función con nombre (integracion) que use el método de Simpson para
+   calcular el valor aproximado de cualquier función . Se recomienda analizar lo
+   siguiente:
+   - **El tipo de dato que devolverá la función integracion**
+     Devolverá un el tipo de dato Double.
+   - **¿Cuáles son los parámetros que recibe la función?**
+   La función integración recibe tres parámetros: dos enteros (a -b) y una función como parámetro que recibe un double y devuelve un double.
+ 
 ### Creación de la función con nombre (integracion) que use el método de Simpson para calcular el valor aproximado de cualquier función.
 
 ```scala
@@ -23,6 +55,11 @@
    val x7=func_integracion(0,1,funcion7)
    ```
 ### Calcula el error que se presenta en cada aproximación
+El error es igual al valor absoluto de la resta entre el valor esperado y el valor obtenido, así:
+   ```math
+   |valorEsperado -valorObtenido|
+   ```
+   Para calcular el error, debes elaborar una función que haga el cálculo respectivo.
  ```scala
 def error(ve:Double,x: Double)= math.abs(ve -x)
 
